@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Luna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER + NAV (Flexbox) -->
+    <header>
+        <nav class="navbar">
+            <div><p class="logo">Café Luna</p></div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#espacios">Espacios</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div><button class="btn btn-fade">Reservar</button></div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <article class="hero-texto">
+            <div class="capsula"><p>Abierto todos los días</p></div>
+            <h1>Café de especialidad <span>tostado en casa</span></h1>
+            <p>Granos seleccionados, pastelería artesanal y un lugar tranquilo para trabajar, leer o charlar. Te esperamos en el corazón de la ciudad.</p>
+            <div class="hero-botones">
+                <a href="#menu" class="btn btn-fade">Ver el menú</a>
+                <a href="#nosotros" class="btn btn-outline">Conocenos</a>
+            </div>
+            <div class="datos">
+                <div><h2>+15</h2><p>VARIEDADES</p></div>
+                <div><h2>8 am</h2><p>APERTURA</p></div>
+                <div><h2>100%</h2><p>ARTESANAL</p></div>
+            </div>
+        </article>
+        <div class="hero-imagen">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&auto=format&fit=crop&q=80" alt="Taza de café">
+        </div>
+    </section>
+
+    <!-- NOSOTROS: article + aside -->
+    <section class="nosotros" id="nosotros">
+        <article>
+            <p class="etiqueta">NUESTRA HISTORIA</p>
+            <h2>Un café, una idea</h2>
+            <p>Empezamos en 2020 con una cafetera y muchas ganas. Hoy tostamos nuestros propios granos y horneamos todo en el local. Creemos que un buen café se disfruta <strong>sin apuro</strong>.</p>
+            <p>Trabajamos con productores de Colombia, Brasil y Etiopía para traerte sabores distintos todas las semanas.</p>
+        </article>
+        <aside>
+            <h2>Horarios</h2>
+            <ul>
+                <li><span>Lunes a viernes</span><code>08:00 - 20:00</code></li>
+                <li><span>Sábados</span><code>09:00 - 22:00</code></li>
+                <li><span>Domingos</span><code>10:00 - 18:00</code></li>
+            </ul>
+        </aside>
+    </section>
+
+    <!-- ESPACIOS: Grid con grid-template-areas -->
+    <section class="espacios" id="espacios">
+        <div class="titulo-seccion">
+            <p class="etiqueta">EL LUGAR</p>
+            <h2>Nuestros espacios</h2>
+        </div>
+        <div class="grilla">
+            <div class="caja caja-1"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&auto=format&fit=crop&q=80" alt="Salón principal"><p>Salón principal</p></div>
+            <div class="caja caja-2"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&auto=format&fit=crop&q=80" alt="Granos de café"><p>Tostadero</p></div>
+            <div class="caja caja-3"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&auto=format&fit=crop&q=80" alt="Barra"><p>La barra</p></div>
+            <div class="caja caja-4"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&auto=format&fit=crop&q=80" alt="Pastelería"><p>Pastelería</p></div>
+        </div>
+    </section>
+
+    <!-- MENÚ: apartado especial generado con innerHTML -->
+    <section class="menu" id="menu">
+        <div class="titulo-seccion">
+            <p class="etiqueta">GENERADO CON innerHTML</p>
+            <h2>Nuestro menú</h2>
+            <p>Las tarjetas de esta sección no están escritas en el HTML: se crean desde <code>script.js</code> recorriendo un array de productos.</p>
+        </div>
+        <div class="productos"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contacto">
+        <div>
+            <p class="logo">Café Luna</p>
+            <p>Av. Siempre Viva 742 — Buenos Aires</p>
+            <p>© 2026 Café Luna. Todos los derechos reservados.</p>
+        </div>
+        <ul class="links-footer">
+            <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
+            <li><a href="#inicio">Volver arriba</a></li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
