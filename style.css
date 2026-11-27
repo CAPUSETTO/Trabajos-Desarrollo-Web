@@ -351,3 +351,28 @@ section {
     font-size: 12px;
     font-weight: 500;
 }
+
+
+@media (max-width: 750px) {
+
+    .primer-articulo{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+    
+    .texto-primer {
+        order: 2;
+        width: 100%;
+    }
+
+    .img-primer {
+        order: 1;
+    }
+
+    .section-principal {
+        display: flex;
+        flex-direction: column;
+        
+    }
+}
